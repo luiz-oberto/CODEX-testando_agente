@@ -99,6 +99,13 @@ Documentação automática do FastAPI:
 http://localhost:8000/docs
 ```
 
+Caso esteja utilizando uma máquina virtual, utilize o seguinte comando para rodar a API:
+
+```bash
+uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+```
+
+
 ## Endpoints
 
 ### Criar aluno
